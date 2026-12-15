@@ -17,6 +17,6 @@
   </PropertyGroup>
   
   <PropertyGroup>
-    <MicrosoftPackagesVersion>[10.0.0, 11)</MicrosoftPackagesVersion>
+    <MicrosoftPackagesVersion>[10.0.0, 12)</MicrosoftPackagesVersion>
   </PropertyGroup>
 </Project>
